@@ -8,8 +8,8 @@ on:
 
 jobs:
   build:
-    uses: cutefishos/.github/.github/workflows/build.yml@main
+    uses: titaniumos/.github/.github/workflows/build.yml@main
     with:
-      dependencies: icons cutefish-toolkit
-      released: cutefish-ghostty-vt
+      dependencies: icons titanium-toolkit
+      released: titanium-ghostty-vt
       packages: zsh fish

@@ -10,7 +10,7 @@
 
 #include "scenario.h"
 
-using namespace cutefish;
+using namespace titanium;
 
 TEST(MenuTest, EachWindowShowsItsMenusInTheMenuBar)
 {
