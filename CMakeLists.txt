@@ -33,6 +33,10 @@ install(DIRECTORY shell-integration DESTINATION ${CMAKE_INSTALL_DATADIR}/titaniu
 titanium_add_translations(titanium-terminal SOURCES src DESKTOP_FILES titanium-terminal.desktop)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/titanium-terminal.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 
+# The application's AppStream metainfo, so the software catalog
+# (the App Store) describes it.
+install(FILES org.titanium.terminal.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
+
 if(BUILD_TESTING)
     add_subdirectory(tests)
 endif()
